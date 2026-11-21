@@ -29,6 +29,10 @@
 - [Hindi (हिन्दी)](https://vidnexaplayer.com/hi/)
 - [Indonesian (Bahasa Indonesia)](https://vidnexaplayer.com/id/)
 
+## Related
+
+- [Vidnexa Studio](https://vidnexastudio.com/): Free online tools and HTML games from the same team.
+
 ## Contact
 
 - info@vidnexaplayer.com
