@@ -22,7 +22,7 @@
 - [How to Save Someone's WhatsApp Status (Photo & Video) 2026](https://vidnexaplayer.com/blog/save-whatsapp-status.html): Save any WhatsApp status photo or video to your gallery in seconds. Step-by-step for Android, including the .Statuses folder fix. Free app.
 - [Video Plays but No Sound on Android? AC3/EAC3 Fix (2026)](https://vidnexaplayer.com/blog/video-no-sound-android.html): Picture plays but no sound? It's usually AC3, E-AC3 or DTS audio your player can't decode. The quick fix, plus 4 more things to check on Android.
 - [Video Not Playing on Android? 7 Fixes That Work (2026)](https://vidnexaplayer.com/blog/video-not-playing-android.html): Video won't open, has no sound, shows a black screen or stutters? Find your symptom and fix it in minutes with these 7 Android fixes. No converting needed.
-- [Vidnexa vs MX Player: Which Android Player Fits You? (2026)](https://vidnexaplayer.com/blog/vidnexa-vs-mx-player.html): Vidnexa vs MX Player compared honestly — format support, HDR, ads, voice control, screen casting and more — to help you pick the right one.
+- [Vidnexa vs MX Player: Which Android Player Fits You? (2026)](https://vidnexaplayer.com/blog/vidnexa-vs-mx-player.html): Vidnexa vs MX Player compared honestly — format support, HDR, ads, Air Gesture, screen casting and more — to help you pick the right one.
 
 ## Other languages
 
