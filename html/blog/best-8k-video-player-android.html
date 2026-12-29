@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KVNTGSPFEL"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+(function(){var s=location.pathname.split('/').filter(Boolean)[0]||'home';s=s.replace(/\.html$/,'');
+gtag('config','G-KVNTGSPFEL',{content_group:s});
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href*="play.google.com"]'):null;if(!a)return;
+var u;try{u=new URL(a.href);}catch(x){return;}
+gtag('event','play_store_click',{app_id:u.searchParams.get('id')||'',campaign:u.searchParams.get('utm_campaign')||'',link_text:(a.textContent||'').trim().slice(0,80),page_section:s,transport_type:'beacon'});},true);})();
+</script>
+<!-- End Google Analytics -->
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>8K Video Player for Android: Will Your Phone Play It? (2026)</title>
+<meta name="description" content="8K video needs hardware most phones lack. Learn how to check your file&#x27;s codec and bitrate, fix stuttering or black screens, and when to cast 8K to a TV instead.">
+<link rel="canonical" href="https://vidnexaplayer.com/blog/best-8k-video-player-android.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:title" content="8K Video Player for Android: Will Your Phone Play It? (2026)">
+<meta property="og:description" content="8K video needs hardware most phones lack. Learn how to check your file&#x27;s codec and bitrate, fix stuttering or black screens, and when to cast 8K to a TV instead.">
+<meta property="og:url" content="https://vidnexaplayer.com/blog/best-8k-video-player-android.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/blog/brand-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>:root{
+  --bg:#0A0912; --bg-2:#0F0D1B; --surface:rgba(255,255,255,0.06); --surface-2:rgba(255,255,255,0.09);
+  --line:rgba(255,255,255,0.10); --line-2:rgba(255,255,255,0.17);
+  --ink:#F4F2FA; --ink-dim:#B3AEC9; --ink-faint:#7A7592;
+  --violet:#7C5CFC; --violet-2:#A78BFA; --coral:#FF6B6B; --cyan:#22D3EE; --amber:#FFB84D;
+  --radius:16px; --radius-lg:26px; --maxw:760px; --ease:cubic-bezier(.16,.84,.32,1);
+}
+[data-theme="light"]{
+  --bg:#F7F5FB; --bg-2:#FBFAFE; --surface:rgba(255,255,255,0.7); --surface-2:#fff;
+  --line:rgba(27,24,48,0.09); --line-2:rgba(27,24,48,0.15);
+  --ink:#1B1830; --ink-dim:#4A4660; --ink-faint:#8783A0;
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+body{ margin:0; background:var(--bg); color:var(--ink); font-family:'Plus Jakarta Sans',system-ui,sans-serif; font-size:17px; line-height:1.75; -webkit-font-smoothing:antialiased; }
+body::before{ content:''; position:fixed; inset:0; background:radial-gradient(circle at 12% 6%, rgba(124,92,252,0.12), transparent 42%), radial-gradient(circle at 88% 14%, rgba(255,107,107,0.08), transparent 40%); pointer-events:none; z-index:0; }
+h1,h2,h3{ font-family:'Fraunces',Georgia,serif; line-height:1.15; letter-spacing:-0.01em; color:var(--ink); }
+a{ color:var(--violet-2); text-decoration:none; }
+a:hover{ text-decoration:underline; }
+img{ max-width:100%; border-radius:var(--radius); display:block; }
+.mono{ font-family:'IBM Plex Mono',monospace; }
+strong,b{ color:var(--ink); font-weight:700; }
+
+/* nav */
+.nav{ position:sticky; top:0; z-index:100; backdrop-filter:blur(16px); background:color-mix(in srgb,var(--bg) 78%, transparent); border-bottom:1px solid var(--line); }
+.nav-in{ max-width:1080px; margin:0 auto; padding:14px 24px; display:flex; align-items:center; justify-content:space-between; }
+.brand{ display:flex; align-items:center; gap:9px; font-family:'Fraunces',serif; font-weight:700; font-size:18px; color:var(--ink); }
+.brand img{ width:28px; height:28px; border-radius:8px; }
+.nav-links{ display:flex; gap:22px; align-items:center; }
+.nav-links a{ color:var(--ink-dim); font-size:14px; }
+.nav-links a:hover{ color:var(--violet-2); text-decoration:none; }
+.nav-cta{ background:linear-gradient(120deg,var(--violet),var(--coral)); color:#fff!important; padding:9px 16px; border-radius:999px; font-size:13.5px; font-weight:700; }
+.nav-cta:hover{ text-decoration:none; }
+@media (max-width:640px){ .nav-links a:not(.nav-cta){ display:none; } }
+
+/* article */
+.article{ max-width:var(--maxw); margin:0 auto; padding:48px 24px 80px; position:relative; z-index:1; }
+.crumbs{ font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--ink-faint); margin-bottom:18px; }
+.crumbs a{ color:var(--ink-faint); }
+.tag{ display:inline-block; font-family:'IBM Plex Mono',monospace; font-size:11.5px; text-transform:uppercase; letter-spacing:0.08em; color:var(--violet-2); margin-bottom:14px; }
+.article h1{ font-size:clamp(2rem,4.4vw,3rem); margin:0 0 16px; }
+.meta{ display:flex; gap:14px; align-items:center; color:var(--ink-faint); font-size:13.5px; margin-bottom:30px; padding-bottom:22px; border-bottom:1px solid var(--line); }
+.lede{ font-size:19px; color:var(--ink-dim); margin-bottom:28px; }
+.hero-img{ width:100%; border-radius:var(--radius-lg); margin:6px 0 30px; box-shadow:0 24px 60px -24px rgba(0,0,0,0.55); }
+.inline-img{ width:100%; border-radius:var(--radius-lg); margin:30px 0; box-shadow:0 20px 50px -20px rgba(0,0,0,0.5); }
+.article h2{ font-size:clamp(1.4rem,2.8vw,1.9rem); margin:40px 0 14px; }
+.article h3{ font-size:1.2rem; margin:28px 0 10px; }
+.article p{ margin:0 0 18px; }
+.article ul,.article ol{ margin:0 0 18px; padding-left:22px; }
+.article li{ margin-bottom:8px; }
+.article table{ width:100%; border-collapse:collapse; margin:8px 0 24px; font-size:15px; }
+.article th,.article td{ text-align:left; padding:11px 14px; border-bottom:1px solid var(--line); }
+.article th{ font-family:'IBM Plex Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.05em; color:var(--ink-dim); }
+.callout{ background:var(--surface-2); border:1px solid var(--line); border-left:3px solid var(--violet); border-radius:var(--radius); padding:18px 20px; margin:24px 0; }
+.callout b{ color:var(--violet-2); }
+
+/* download CTA block */
+.dl-cta{ background:linear-gradient(135deg,var(--violet),var(--coral)); border-radius:var(--radius-lg); padding:30px 26px; text-align:center; margin:34px 0; color:#fff; }
+.dl-cta h3{ color:#fff; font-size:1.35rem; margin:0 0 8px; }
+.dl-cta p{ color:rgba(255,255,255,0.9); margin:0 0 18px; font-size:15px; }
+.dl-btn{ display:inline-flex; align-items:center; gap:9px; background:#fff; color:var(--violet)!important; padding:13px 24px; border-radius:999px; font-weight:700; font-size:15px; }
+.dl-btn:hover{ text-decoration:none; transform:translateY(-2px); }
+.inline-dl{ font-weight:700; }
+
+/* share row */
+.share{ display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin:30px 0; padding:18px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.share span{ font-size:13px; color:var(--ink-faint); font-family:'IBM Plex Mono',monospace; }
+.share a{ display:inline-flex; align-items:center; gap:7px; font-size:13px; padding:8px 14px; border-radius:999px; border:1px solid var(--line-2); color:var(--ink); }
+.share a:hover{ text-decoration:none; border-color:var(--violet); color:var(--violet-2); }
+
+/* related */
+.related{ margin-top:40px; }
+.related h3{ font-size:1.1rem; margin-bottom:14px; }
+.related-grid{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.rel-card{ background:var(--surface-2); border:1px solid var(--line); border-radius:var(--radius); padding:16px 18px; }
+.rel-card a{ color:var(--ink); font-weight:700; font-size:14.5px; }
+.rel-card span{ display:block; color:var(--ink-faint); font-size:12.5px; margin-top:4px; }
+@media (max-width:560px){ .related-grid{ grid-template-columns:1fr; } }
+
+/* footer */
+footer{ border-top:1px solid var(--line); padding:40px 24px; text-align:center; color:var(--ink-dim); font-size:13px; position:relative; z-index:1; }
+footer a{ color:var(--ink-dim); text-decoration:underline; }
+footer .tm-note{ margin:8px 0 0; font-size:12px; }
+
+.theme-toggle{ width:34px; height:34px; border-radius:50%; background:var(--surface-2); border:1px solid var(--line); color:var(--ink); font-size:15px; cursor:pointer; }
+</style>
+
+
+
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "8K Video Player for Android: Will Your Phone Play It? (2026)",
+ "description": "8K video needs hardware most phones lack. Learn how to check your file's codec and bitrate, fix stuttering or black screens, and when to cast 8K to a TV instead.",
+ "author": {
+  "@type": "Organization",
+  "name": "Vidnexa Team"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Authenticode Solution"
+ },
+ "datePublished": "2026-12-29",
+ "dateModified": "2026-12-29",
+ "inLanguage": "en",
+ "mainEntityOfPage": "https://vidnexaplayer.com/blog/best-8k-video-player-android.html"
+}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can my Android phone play 4K video?", "acceptedAnswer": {"@type": "Answer", "text": "Most phones from the last few years can play 4K H.264 and HEVC (H.265) video. Problems usually come from 10-bit HEVC, very high bitrates or 60 fps files on older or budget phones. Open the file's media info to see its codec, resolution and bitrate, then compare it with what your phone handles smoothly."}}, {"@type": "Question", "name": "Why does my 4K video stutter?", "acceptedAnswer": {"@type": "Answer", "text": "The most common causes are battery saver throttling the processor, a bitrate or frame rate that is too high for the phone's decoder, or a player falling back to software decoding. Turn battery saver off, close other apps, and try switching the decoder in the player's settings."}}, {"@type": "Question", "name": "Is Vidnexa's HDR+ the same as HDR10?", "acceptedAnswer": {"@type": "Answer", "text": "No. HDR10, HLG and Dolby Vision are formats stored inside a video file. Vidnexa's HDR+ is a picture-enhancement mode that boosts contrast, brightness and colour on the video you are watching, with presets such as Warm, Neon and Sepia. It works on ordinary videos too."}}, {"@type": "Question", "name": "Can I cast 4K video from my phone to a TV?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if your TV has Chromecast built in (most Android TV and Google TV sets) or a Chromecast or Google TV device is plugged in. The TV also has to support 4K, and a strong Wi-Fi connection helps. TVs without Google Cast can show your phone through screen mirroring instead, usually at lower quality."}}, {"@type": "Question", "name": "Is Vidnexa Player free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is free to download from Google Play. The free version contains ads, and there are optional in-app purchases. No sign-up or account is needed."}}]}
+</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-in">
+  <a href="../" class="brand"><img width="28" height="28" src="../img/blog/brand-logo.png" alt="Vidnexa"> Vidnexa</a>
+  <div class="nav-links">
+    <a href="../#features">Features</a>
+    <a href="../#faq">FAQ</a>
+    <a href="blog.html">Blog</a>
+    <a href="https://play.google.com/store/apps/details?id=com.vidnexa.videoplayer&amp;utm_source=website&amp;utm_medium=blog&amp;utm_campaign=best-8k-video-player-android" class="nav-cta">Download App ↗</a>
+    <button class="theme-toggle" id="tg" aria-label="Theme">☀</button>
+  </div>
+</div></nav>
+
+<article class="article">
+  <div class="crumbs"><a href="../">Home</a> / <a href="blog.html">Blog</a> / Guide</div>
+  <span class="tag">Guide</span>
+<h1>8K Video Player for Android: Will Your Phone Really Play 8K?</h1>
+<div class="meta"><span>By Vidnexa Team</span><span>·</span><span>6 min read</span><span>·</span><span>Updated December 2026</span></div>
+<img style="aspect-ratio:1100/619" src="../img/blog/photo-8f2c3981aa.jpg" alt="High-resolution video playing full-screen on an Android phone in Vidnexa Player" class="hero-img">
+<p class="lede">8K video sounds like the ultimate setting, but most phones can't decode it and most phone screens can't show it. Before you download another "8K player", it helps to know what 8K really asks of your phone, and how to tell whether a file will play at all.</p>
+<p>This guide explains it in plain words: what an 8K file needs, how to check your phone in a minute, what to do when an 8K video stutters or shows a black screen, and when it makes more sense to watch it on a TV.</p>
+<h2>What 8K actually means</h2>
+<p>8K is a resolution of 7680 × 4320 pixels, four times as many as 4K (3840 × 2160) and sixteen times as many as Full HD. A video that big is a lot of work for a phone: it has to be decoded 24 to 60 times every second, and the decoding is done by a dedicated chip block, not by the player app.</p>
+<p>That is why the player matters less than people think. A good player can pick the right decoder, show you what is wrong and let you switch, but it cannot add a hardware decoder your phone does not have.</p>
+<h2>Step 1: check what your 8K file uses</h2>
+<ul>
+<li><strong>Codec:</strong> 8K files are usually HEVC (H.265), AV1 or VP9. H.264 at 8K is rare and huge.</li>
+<li><strong>Bit depth:</strong> HDR 8K files are almost always 10-bit, which is harder to decode than 8-bit.</li>
+<li><strong>Bitrate:</strong> 8K files often run at very high bitrates. A big bitrate is what makes a file choke even on a strong phone.</li>
+<li><strong>Frame rate:</strong> 8K at 60 fps asks for twice the work of 8K at 30 fps.</li>
+</ul>
+<p>In Vidnexa Player, start the video, open <strong>Player Controls</strong> and tap <strong>Media info</strong> to see the codec and resolution of the file.</p>
+<div class="callout"><b>Quick rule:</b> if your phone cannot decode the codec at that resolution in hardware, the video will stutter or show a black screen in <em>any</em> player. The fix is a different file, not a different app.</div>
+<h2>Step 2: will your phone play 8K?</h2>
+<p>Only some recent high-end phones can decode 8K in hardware, and support depends on the exact chip and the codec. Your phone's official specification page, or the chip maker's page, usually lists the maximum video decode resolution. Look for "8K" next to "decode" or "playback", not just "8K recording".</p>
+<p>If your phone does not list 8K decoding, it may still open the file, but expect stuttering, because the work falls back to the processor.</p>
+<h2>Fixing an 8K video that stutters or shows a black screen</h2>
+<table>
+<tr><th>What you see</th><th>Likely cause</th><th>What to try</th></tr>
+<tr><td>Sound plays, picture is black</td><td>The phone can't decode that codec at 8K in hardware</td><td>Switch the decoder (hardware ↔ software) in Player Controls</td></tr>
+<tr><td>Picture stutters, sound is fine</td><td>Bitrate or frame rate too heavy</td><td>Turn battery saver off, close other apps, try a 30 fps version</td></tr>
+<tr><td>Phone gets hot and slows down</td><td>Software decoding or charging while playing</td><td>Unplug, lower brightness, take breaks</td></tr>
+<tr><td>File won't open</td><td>Codec or container isn't supported</td><td>Try a player with broad built-in decoding, see our <a href="play-mkv-hevc-android.html">MKV &amp; HEVC guide</a></td></tr>
+<tr><td>Washed-out colours</td><td>HDR file shown without HDR support</td><td>Watch on an HDR-capable screen</td></tr>
+</table>
+<p>If the problem isn't specific to 8K, see our guide to <a href="video-not-playing-android.html">why videos won't play on Android</a>.</p>
+<div class="dl-cta"><h3>Try Vidnexa Player free</h3><p>4K/8K video, HDR+ picture modes, subtitles, music, gallery and files in one app. Free to download · contains ads · in-app purchases · no sign-up needed.</p><a href="https://play.google.com/store/apps/details?id=com.vidnexa.videoplayer&amp;utm_source=website&amp;utm_medium=blog&amp;utm_campaign=best-8k-video-player-android" class="dl-btn">▶ Get it on Google Play</a></div>
+<h2>Does 8K even look better on a phone?</h2>
+<p>Most phone screens are between Full HD and QHD. An 8K video is scaled down to fit, so the gain over 4K is small on a phone. 8K starts to make sense on a large 8K TV. For everyday watching on a phone, a clean 4K file at a sensible bitrate usually looks the same and plays far more smoothly. Our guide to <a href="best-4k-video-player-android.html">choosing a 4K player for Android</a> covers that case.</p>
+<h2>Playing 8K files in Vidnexa Player</h2>
+<ol>
+<li><a href="https://play.google.com/store/apps/details?id=com.vidnexa.videoplayer&amp;utm_source=website&amp;utm_medium=blog&amp;utm_campaign=best-8k-video-player-android" class="inline-dl">Install Vidnexa Player</a> from Google Play and allow access to your videos.</li>
+<li>Open the 8K file from the video library or from its folder.</li>
+<li>If it stutters or shows a black screen, open <strong>Player Controls</strong> and try the other option under <strong>Decoder</strong>.</li>
+<li>Open <strong>Media info</strong> to see the codec and resolution of the file.</li>
+<li>If your phone just can't handle it, cast the video to a TV, or use a 4K copy of the same video.</li>
+</ol>
+<h2>Watching 8K on a TV</h2>
+<p>Casting sends the video file to the TV, so playback depends on the TV's own decoder and your Wi-Fi, not on your phone's chip. Vidnexa uses Google Cast, which works with TVs that have Chromecast built in and with Chromecast or Google TV devices. The TV itself must support 8K at that codec, otherwise it will not play it. If your TV does not support Google Cast, read about <a href="cast-android-to-tv.html">casting Android to a TV without Chromecast</a>.</p>
+<h2>Storage and battery</h2>
+<ul>
+<li><strong>Storage:</strong> 8K videos can take several gigabytes for a few minutes. Keep an eye on free space.</li>
+<li><strong>Battery:</strong> hardware decoding uses much less power than software decoding. If a file only plays in software mode, expect a warm phone and quick battery drain.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<p><b>Can any Android phone play 8K video?</b><br>No. Only some recent high-end phones can decode 8K in hardware, and it depends on the codec. Check your phone's specification for 8K video decoding. If it isn't listed, the video may stutter or show a black screen in any player.</p>
+<p><b>Why does my 8K video show a black screen?</b><br>Usually the phone cannot decode that codec at that resolution in hardware, so you hear sound but see no picture. Try switching the decoder in the player's settings, or use a lower-resolution copy of the video.</p>
+<p><b>Is an 8K video better than 4K on my phone?</b><br>On most phones the difference is small, because the screen is much lower than 8K and the video is scaled down. 8K matters more on a large 8K TV.</p>
+<p><b>Can I watch 8K video from my phone on a TV?</b><br>Yes, if the TV supports 8K and the video's codec. With Google Cast the TV decodes the file itself, so your phone's chip matters less.</p>
+<p><b>Is Vidnexa Player free?</b><br>Yes, it is free to download from Google Play. The free version contains ads, and there are optional in-app purchases. No sign-up or account is needed.</p>
+<div class="dl-cta"><h3>Try Vidnexa Player free</h3><p>4K/8K video, HDR+ picture modes, subtitles, music, gallery and files in one app. Free to download · contains ads · in-app purchases · no sign-up needed.</p><a href="https://play.google.com/store/apps/details?id=com.vidnexa.videoplayer&amp;utm_source=website&amp;utm_medium=blog&amp;utm_campaign=best-8k-video-player-android" class="dl-btn">▶ Get it on Google Play</a></div>
+<div class="share">
+    <span>Share:</span>
+    <a href="https://api.whatsapp.com/send?text=https://vidnexaplayer.com/blog/best-8k-video-player-android.html" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://t.me/share/url?url=https://vidnexaplayer.com/blog/best-8k-video-player-android.html" target="_blank" rel="noopener">Telegram</a>
+    <a href="https://twitter.com/intent/tweet?url=https://vidnexaplayer.com/blog/best-8k-video-player-android.html" target="_blank" rel="noopener">X</a>
+    <a href="https://www.facebook.com/sharer/sharer.php?u=https://vidnexaplayer.com/blog/best-8k-video-player-android.html" target="_blank" rel="noopener">Facebook</a>
+  </div>
+
+  <div class="related">
+    <h3>Read next</h3>
+    <div class="related-grid"><div class="rel-card"><a href="best-4k-video-player-android.html">Best 4K Video Player for Android: How to Choose</a><span>Check what your phone can play</span></div><div class="rel-card"><a href="play-mkv-hevc-android.html">How to Play MKV & HEVC Files on Android</a><span>No extra codecs needed</span></div><div class="rel-card"><a href="video-not-playing-android.html">Why Videos Won't Play on Android</a><span>Quick fixes</span></div><div class="rel-card"><a href="cast-android-to-tv.html">Cast Android to TV Without Chromecast</a><span>Step-by-step guide</span></div></div>
+  </div>
+</article>
+
+<footer>
+  <p>© 2025–2026 Vidnexa Player · by Authenticode Solution · <a href="https://play.google.com/store/apps/details?id=com.vidnexa.videoplayer&amp;utm_source=website&amp;utm_medium=blog&amp;utm_campaign=best-8k-video-player-android">Get it on Google Play</a></p>
+  <p><a class="alt-badge" href="https://alternativeto.net/software/vidnexa-ultra-hd-video-player/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener" style="display:inline-block;margin-top:14px;line-height:0;max-width:100%"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="Vidnexa | AlternativeTo" width="244" height="79" loading="lazy" decoding="async" style="width:244px;max-width:100%;height:auto;aspect-ratio:244/79"></a></p>
+  <p class="foot-links" style="margin:10px 0 0;line-height:2"><a href="../blog/best-video-player-android-2026.html">Best video player 2026</a> · <a href="../blog/best-8k-video-player-android.html">Best 4K player guide</a> · <a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms-of-use.html">Terms of Use</a></p>
+  <p class="studio-line" style="margin-top:10px">More free tools and games: <a href="https://vidnexastudio.com/">Vidnexa Studio</a></p> <p class="tm-note">WhatsApp is a trademark of its owner. Vidnexa Player is not affiliated with or endorsed by WhatsApp.</p>
+</footer>
+<script>
+  const tg=document.getElementById('tg');const r=document.documentElement;
+  tg&&tg.addEventListener('click',()=>{const d=r.getAttribute('data-theme')!=='light';r.setAttribute('data-theme',d?'light':'dark');tg.textContent=d?'🌙':'☀';});
+</script>
+</body>
+</html>

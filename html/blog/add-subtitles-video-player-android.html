@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KVNTGSPFEL"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+(function(){var s=location.pathname.split('/').filter(Boolean)[0]||'home';s=s.replace(/\.html$/,'');
+gtag('config','G-KVNTGSPFEL',{content_group:s});
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href*="play.google.com"]'):null;if(!a)return;
+var u;try{u=new URL(a.href);}catch(x){return;}
+gtag('event','play_store_click',{app_id:u.searchParams.get('id')||'',campaign:u.searchParams.get('utm_campaign')||'',link_text:(a.textContent||'').trim().slice(0,80),page_section:s,transport_type:'beacon'});},true);})();
+</script>
+<!-- End Google Analytics -->
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Add Subtitles to a Video on Android (SRT, Step by Step)</title>
+<meta name="description" content="Turn on built-in subtitles or add a separate .srt file in your Android video player. Fix late or early subtitles with sync, and fix garbled text with UTF-8.">
+<link rel="canonical" href="https://vidnexaplayer.com/blog/add-subtitles-video-player-android.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Add Subtitles to a Video on Android (SRT, Step by Step)">
+<meta property="og:description" content="Turn on built-in subtitles or add a separate .srt file in your Android video player. Fix late or early subtitles with sync, and fix garbled text with UTF-8.">
+<meta property="og:url" content="https://vidnexaplayer.com/blog/add-subtitles-video-player-android.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/blog/brand-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>:root{
+  --bg:#0A0912; --bg-2:#0F0D1B; --surface:rgba(255,255,255,0.06); --surface-2:rgba(255,255,255,0.09);
+  --line:rgba(255,255,255,0.10); --line-2:rgba(255,255,255,0.17);
+  --ink:#F4F2FA; --ink-dim:#B3AEC9; --ink-faint:#7A7592;
+  --violet:#7C5CFC; --violet-2:#A78BFA; --coral:#FF6B6B; --cyan:#22D3EE; --amber:#FFB84D;
+  --radius:16px; --radius-lg:26px; --maxw:760px; --ease:cubic-bezier(.16,.84,.32,1);
+}
+[data-theme="light"]{
+  --bg:#F7F5FB; --bg-2:#FBFAFE; --surface:rgba(255,255,255,0.7); --surface-2:#fff;
+  --line:rgba(27,24,48,0.09); --line-2:rgba(27,24,48,0.15);
+  --ink:#1B1830; --ink-dim:#4A4660; --ink-faint:#8783A0;
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+body{ margin:0; background:var(--bg); color:var(--ink); font-family:'Plus Jakarta Sans',system-ui,sans-serif; font-size:17px; line-height:1.75; -webkit-font-smoothing:antialiased; }
+body::before{ content:''; position:fixed; inset:0; background:radial-gradient(circle at 12% 6%, rgba(124,92,252,0.12), transparent 42%), radial-gradient(circle at 88% 14%, rgba(255,107,107,0.08), transparent 40%); pointer-events:none; z-index:0; }
+h1,h2,h3{ font-family:'Fraunces',Georgia,serif; line-height:1.15; letter-spacing:-0.01em; color:var(--ink); }
+a{ color:var(--violet-2); text-decoration:none; }
+a:hover{ text-decoration:underline; }
+img{ max-width:100%; border-radius:var(--radius); display:block; }
+.mono{ font-family:'IBM Plex Mono',monospace; }
+strong,b{ color:var(--ink); font-weight:700; }
+
+/* nav */
+.nav{ position:sticky; top:0; z-index:100; backdrop-filter:blur(16px); background:color-mix(in srgb,var(--bg) 78%, transparent); border-bottom:1px solid var(--line); }
+.nav-in{ max-width:1080px; margin:0 auto; padding:14px 24px; display:flex; align-items:center; justify-content:space-between; }
+.brand{ display:flex; align-items:center; gap:9px; font-family:'Fraunces',serif; font-weight:700; font-size:18px; color:var(--ink); }
+.brand img{ width:28px; height:28px; border-radius:8px; }
+.nav-links{ display:flex; gap:22px; align-items:center; }
+.nav-links a{ color:var(--ink-dim); font-size:14px; }
+.nav-links a:hover{ color:var(--violet-2); text-decoration:none; }
+.nav-cta{ background:linear-gradient(120deg,var(--violet),var(--coral)); color:#fff!important; padding:9px 16px; border-radius:999px; font-size:13.5px; font-weight:700; }
+.nav-cta:hover{ text-decoration:none; }
+@media (max-width:640px){ .nav-links a:not(.nav-cta){ display:none; } }
+
+/* article */
+.article{ max-width:var(--maxw); margin:0 auto; padding:48px 24px 80px; position:relative; z-index:1; }
+.crumbs{ font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--ink-faint); margin-bottom:18px; }
+.crumbs a{ color:var(--ink-faint); }
+.tag{ display:inline-block; font-family:'IBM Plex Mono',monospace; font-size:11.5px; text-transform:uppercase; letter-spacing:0.08em; color:var(--violet-2); margin-bottom:14px; }
+.article h1{ font-size:clamp(2rem,4.4vw,3rem); margin:0 0 16px; }
+.meta{ display:flex; gap:14px; align-items:center; color:var(--ink-faint); font-size:13.5px; margin-bottom:30px; padding-bottom:22px; border-bottom:1px solid var(--line); }
+.lede{ font-size:19px; color:var(--ink-dim); margin-bottom:28px; }
+.hero-img{ width:100%; border-radius:var(--radius-lg); margin:6px 0 30px; box-shadow:0 24px 60px -24px rgba(0,0,0,0.55); }
+.inline-img{ width:100%; border-radius:var(--radius-lg); margin:30px 0; box-shadow:0 20px 50px -20px rgba(0,0,0,0.5); }
+.article h2{ font-size:clamp(1.4rem,2.8vw,1.9rem); margin:40px 0 14px; }
+.article h3{ font-size:1.2rem; margin:28px 0 10px; }
+.article p{ margin:0 0 18px; }
+.article ul,.article ol{ margin:0 0 18px; padding-left:22px; }
+.article li{ margin-bottom:8px; }
+.article table{ width:100%; border-collapse:collapse; margin:8px 0 24px; font-size:15px; }
+.article th,.article td{ text-align:left; padding:11px 14px; border-bottom:1px solid var(--line); }
+.article th{ font-family:'IBM Plex Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:0.05em; color:var(--ink-dim); }
+.callout{ background:var(--surface-2); border:1px solid var(--line); border-left:3px solid var(--violet); border-radius:var(--radius); padding:18px 20px; margin:24px 0; }
+.callout b{ color:var(--violet-2); }
+
+/* download CTA block */
+.dl-cta{ background:linear-gradient(135deg,var(--violet),var(--coral)); border-radius:var(--radius-lg); padding:30px 26px; text-align:center; margin:34px 0; color:#fff; }
+.dl-cta h3{ color:#fff; font-size:1.35rem; margin:0 0 8px; }
+.dl-cta p{ color:rgba(255,255,255,0.9); margin:0 0 18px; font-size:15px; }
+.dl-btn{ display:inline-flex; align-items:center; gap:9px; background:#fff; color:var(--violet)!important; padding:13px 24px; border-radius:999px; font-weight:700; font-size:15px; }
+.dl-btn:hover{ text-decoration:none; transform:translateY(-2px); }
+.inline-dl{ font-weight:700; }
+
+/* share row */
+.share{ display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin:30px 0; padding:18px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.share span{ font-size:13px; color:var(--ink-faint); font-family:'IBM Plex Mono',monospace; }
+.share a{ display:inline-flex; align-items:center; gap:7px; font-size:13px; padding:8px 14px; border-radius:999px; border:1px solid var(--line-2); color:var(--ink); }
+.share a:hover{ text-decoration:none; border-color:var(--violet); color:var(--violet-2); }
+
+/* related */
+.related{ margin-top:40px; }
+.related h3{ font-size:1.1rem; margin-bottom:14px; }
+.related-grid{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.rel-card{ background:var(--surface-2); border:1px solid var(--line); border-radius:var(--radius); padding:16px 18px; }
+.rel-card a{ color:var(--ink); font-weight:700; font-size:14.5px; }
+.rel-card span{ display:block; color:var(--ink-faint); font-size:12.5px; margin-top:4px; }
+@media (max-width:560px){ .related-grid{ grid-template-columns:1fr; } }
+
+/* footer */
+footer{ border-top:1px solid var(--line); padding:40px 24px; text-align:center; color:var(--ink-dim); font-size:13px; position:relative; z-index:1; }
+footer a{ color:var(--ink-dim); text-decoration:underline; }
+footer .tm-note{ margin:8px 0 0; font-size:12px; }
+
+.theme-toggle{ width:34px; height:34px; border-radius:50%; background:var(--surface-2); border:1px solid var(--line); color:var(--ink); font-size:15px; cursor:pointer; }
+</style>
+
+
+
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "How to Add Subtitles to a Video on Android (SRT, Step by Step)",
+ "description": "Turn on built-in subtitles or add a separate .srt file in your Android video player. Fix late or early subtitles with sync, and fix garbled text with UTF-8.",
+ "author": {
+  "@type": "Organization",
+  "name": "Vidnexa Team"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Authenticode Solution"
+ },
+ "datePublished": "2026-12-29",
+ "dateModified": "2026-12-29",
+ "inLanguage": "en",
+ "mainEntityOfPage": "https://vidnexaplayer.com/blog/add-subtitles-video-player-android.html"
+}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can my Android phone play 4K video?", "acceptedAnswer": {"@type": "Answer", "text": "Most phones from the last few years can play 4K H.264 and HEVC (H.265) video. Problems usually come from 10-bit HEVC, very high bitrates or 60 fps files on older or budget phones. Open the file's media info to see its codec, resolution and bitrate, then compare it with what your phone handles smoothly."}}, {"@type": "Question", "name": "Why does my 4K video stutter?", "acceptedAnswer": {"@type": "Answer", "text": "The most common causes are battery saver throttling the processor, a bitrate or frame rate that is too high for the phone's decoder, or a player falling back to software decoding. Turn battery saver off, close other apps, and try switching the decoder in the player's settings."}}, {"@type": "Question", "name": "Is Vidnexa's HDR+ the same as HDR10?", "acceptedAnswer": {"@type": "Answer", "text": "No. HDR10, HLG and Dolby Vision are formats stored inside a video file. Vidnexa's HDR+ is a picture-enhancement mode that boosts contrast, brightness and colour on the video you are watching, with presets such as Warm, Neon and Sepia. It works on ordinary videos too."}}, {"@type": "Question", "name": "Can I cast 4K video from my phone to a TV?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if your TV has Chromecast built in (most Android TV and Google TV sets) or a Chromecast or Google TV device is plugged in. The TV also has to support 4K, and a strong Wi-Fi connection helps. TVs without Google Cast can show your phone through screen mirroring instead, usually at lower quality."}}, {"@type": "Question", "name": "Is Vidnexa Player free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is free to download from Google Play. The free version contains ads, and there are optional in-app purchases. No sign-up or account is needed."}}]}
+</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-in">
+  <a href="../" class="brand"><img width="28" height="28" src="../img/blog/brand-logo.png" alt="Vidnexa"> Vidnexa</a>
+  <div class="nav-links">
+    <a href="../#features">Features</a>
+    <a href="../#faq">FAQ</a>
+    <a href="blog.html">Blog</a>
+    <a href="https://play.google.com/store/apps/details?id=com.vidnexa.videoplayer&amp;utm_source=website&amp;utm_medium=blog&amp;utm_campaign=add-subtitles-video-player-android" class="nav-cta">Download App ↗</a>
+    <button class="theme-toggle" id="tg" aria-label="Theme">☀</button>
+  </div>
+</div></nav>
+
+<article class="article">
+  <div class="crumbs"><a href="../">Home</a> / <a href="blog.html">Blog</a> / How-to</div>
+  <span class="tag">How-to</span>
+<h1>How to Add Subtitles to a Video on Android</h1>
+<div class="meta"><span>By Vidnexa Team</span><span>·</span><span>4 min read</span><span>·</span><span>Updated December 2026</span></div>
+<img src="../img/blog/player-controls-subtitles.webp" alt="Vidnexa Player Player Controls showing the Subtitles and Sub sync buttons" class="hero-img" width="1080" height="350" style="aspect-ratio:1080/350;width:100%;height:auto">
+<p class="lede"><strong>Quick answer:</strong> if the subtitle is inside the video, tap the <strong>CC (subtitle) icon</strong> while it plays and pick a track. If you have a separate <strong>.srt</strong> file, put it in the same folder as the video with exactly the same name (for example <em>Movie.mkv</em> and <em>Movie.srt</em>), then open the video. If the timing is off, use subtitle sync.</p>
+<p>Watching a movie and can't follow the dialogue? Adding subtitles is easy. This guide covers both ways: turning on a subtitle that is already inside the video, and adding a separate subtitle file.</p>
+<h2>Method 1: turn on a subtitle inside the video</h2>
+<p>Many MKV movies already contain subtitles, they are just switched off.</p>
+<ol>
+<li>Play the video and tap the screen once.</li>
+<li>Open <strong>Player Controls › Subtitles</strong> (or tap the CC icon).</li>
+<li>Choose the track in your language from the list, such as English or Hindi.</li>
+</ol>
+<h2>Method 2: add a separate .srt subtitle file</h2>
+<ol>
+<li>Download a subtitle file for the <strong>exact version</strong> of your movie. It is usually an .srt file.</li>
+<li>Save it in the same folder as the video.</li>
+<li>Give it exactly the same name as the video: <em>Movie.2024.mkv</em> goes with <em>Movie.2024.srt</em>.</li>
+<li>Open the video. If no subtitle shows, pick the track from the CC menu.</li>
+</ol>
+<div class="dl-cta"><h3>Try Vidnexa Player free</h3><p>4K/8K video, HDR+ picture modes, subtitles, music, gallery and files in one app. Free to download · contains ads · in-app purchases · no sign-up needed.</p><a href="https://play.google.com/store/apps/details?id=com.vidnexa.videoplayer&amp;utm_source=website&amp;utm_medium=blog&amp;utm_campaign=add-subtitles-video-player-android" class="dl-btn">▶ Get it on Google Play</a></div>
+<h2>Subtitle running early or late?</h2>
+<p>That means the subtitle belongs to a different version of the video. In Vidnexa Player, open <strong>Player Controls › Subtitles › Sub sync</strong> and shift the timing forward or back until it matches. If the gap keeps growing as the movie plays, download the subtitle made for your exact version instead.</p>
+<h2>Strange letters or boxes instead of text?</h2>
+<p>This is a text-encoding problem, common with Hindi and other non-English subtitles. Open the .srt file on a computer, save it in <strong>UTF-8</strong> encoding, then try again.</p>
+<h2>Which subtitle formats work?</h2>
+<p>Vidnexa Player reads <strong>SRT, SSA, ASS and VTT</strong> subtitles, whether they are inside the video or in a separate file. Image-based subtitles taken from Blu-ray discs (PGS) don't work in every player.</p>
+<p>For other playback problems, see <a href="video-no-sound-android.html">video plays but no sound</a> and <a href="play-mkv-hevc-android.html">how to play MKV and HEVC files</a>. This guide is also available in Hindi: <a href="../hi/blog/video-player-mein-subtitle-kaise-lagaye.html" hreflang="hi">Video player mein subtitle kaise lagaye</a>.</p>
+<h2>Frequently asked questions</h2>
+<p><b>How do I turn on subtitles in a video?</b><br>Tap the screen while the video plays, open the CC (subtitle) icon in Player Controls and pick the track in your language.</p>
+<p><b>How do I add an SRT file to a video?</b><br>Put the .srt file in the same folder as the video with exactly the same name, then open the video and choose the track from the CC menu.</p>
+<p><b>My subtitles are late. What should I do?</b><br>Use the player's subtitle sync option to shift the timing. If the gap keeps growing, download a subtitle made for your exact version of the movie.</p>
+<p><b>Which subtitle formats does Vidnexa Player support?</b><br>SRT, SSA, ASS and VTT, either inside the video or as a separate file, with subtitle sync.</p>
+<p><b>Is Vidnexa Player free?</b><br>Yes, it is free to download from Google Play. The free version contains ads, and there are optional in-app purchases. No sign-up or account is needed.</p>
+<div class="dl-cta"><h3>Try Vidnexa Player free</h3><p>4K/8K video, HDR+ picture modes, subtitles, music, gallery and files in one app. Free to download · contains ads · in-app purchases · no sign-up needed.</p><a href="https://play.google.com/store/apps/details?id=com.vidnexa.videoplayer&amp;utm_source=website&amp;utm_medium=blog&amp;utm_campaign=add-subtitles-video-player-android" class="dl-btn">▶ Get it on Google Play</a></div>
+<div class="share">
+    <span>Share:</span>
+    <a href="https://api.whatsapp.com/send?text=https://vidnexaplayer.com/blog/add-subtitles-video-player-android.html" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://t.me/share/url?url=https://vidnexaplayer.com/blog/add-subtitles-video-player-android.html" target="_blank" rel="noopener">Telegram</a>
+    <a href="https://twitter.com/intent/tweet?url=https://vidnexaplayer.com/blog/add-subtitles-video-player-android.html" target="_blank" rel="noopener">X</a>
+    <a href="https://www.facebook.com/sharer/sharer.php?u=https://vidnexaplayer.com/blog/add-subtitles-video-player-android.html" target="_blank" rel="noopener">Facebook</a>
+  </div>
+
+  <div class="related">
+    <h3>Read next</h3>
+    <div class="related-grid"><div class="rel-card"><a href="play-mkv-hevc-android.html">How to Play MKV & HEVC Files on Android</a><span>No extra codecs needed</span></div><div class="rel-card"><a href="video-no-sound-android.html">Video Plays but No Sound on Android</a><span>AC3 / E-AC3 / DTS fixes</span></div><div class="rel-card"><a href="open-mkv-avi-mov-flv-android.html">How to Open MKV, AVI, MOV and FLV</a><span>Every format, one by one</span></div><div class="rel-card"><a href="best-video-player-android-2026.html">Best Video Player for Android 2026</a><span>Which one fits you</span></div></div>
+  </div>
+</article>
+
+<footer>
+  <p>© 2025–2026 Vidnexa Player · by Authenticode Solution · <a href="https://play.google.com/store/apps/details?id=com.vidnexa.videoplayer&amp;utm_source=website&amp;utm_medium=blog&amp;utm_campaign=add-subtitles-video-player-android">Get it on Google Play</a></p>
+  <p><a class="alt-badge" href="https://alternativeto.net/software/vidnexa-ultra-hd-video-player/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener" style="display:inline-block;margin-top:14px;line-height:0;max-width:100%"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="Vidnexa | AlternativeTo" width="244" height="79" loading="lazy" decoding="async" style="width:244px;max-width:100%;height:auto;aspect-ratio:244/79"></a></p>
+  <p class="foot-links" style="margin:10px 0 0;line-height:2"><a href="../blog/best-video-player-android-2026.html">Best video player 2026</a> · <a href="../blog/add-subtitles-video-player-android.html">Best 4K player guide</a> · <a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms-of-use.html">Terms of Use</a></p>
+  <p class="studio-line" style="margin-top:10px">More free tools and games: <a href="https://vidnexastudio.com/">Vidnexa Studio</a></p> <p class="tm-note">WhatsApp is a trademark of its owner. Vidnexa Player is not affiliated with or endorsed by WhatsApp.</p>
+</footer>
+<script>
+  const tg=document.getElementById('tg');const r=document.documentElement;
+  tg&&tg.addEventListener('click',()=>{const d=r.getAttribute('data-theme')!=='light';r.setAttribute('data-theme',d?'light':'dark');tg.textContent=d?'🌙':'☀';});
+</script>
+</body>
+</html>
